@@ -557,3 +557,12 @@ h3 { font-size: var(--fs-h3); font-weight: 600; letter-spacing: 0; }
   .foot .wrap { grid-template-columns: 1fr auto; }
   .foot .disc { grid-column: 1 / -1; }
 }
+
+/* a model page's full list: what Link does with that model, row by row */
+.specs { display: grid; grid-template-columns: 1fr; gap: 4px 32px; margin: 28px 0 0; }
+.specs dt { color: var(--txt); margin-top: 14px; }
+.specs dd { margin: 0; color: var(--txt3); }
+@media (min-width: 720px) {
+  .specs { grid-template-columns: minmax(180px, 280px) 1fr; gap: 14px 32px; }
+  .specs dt { margin-top: 0; }
+}
